@@ -1,0 +1,1 @@
+I want you to build your own AI model. You can build it however you like, you are in charge of this project.
